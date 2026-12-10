@@ -2,7 +2,7 @@
 
 An end-to-end, supply chain and freight analytics project combining **Machine Learning (Python `scikit-learn`)**, **SQL Server (T-SQL)**, and **Power BI** to predict shipment delays before arrival and simulate penalty cost reductions.
 
-![Freight Dashboard Preview](freight_dashboard_preview.png)
+![Freight Dashboard Preview](freight dashboard prevview.png)
 
 ## 1. Business Problem
 Global freight and distribution operations lose millions of dollars annually to late deliveries, tight shipping-mode SLAs, and regional transit bottlenecks. Without predictive risk scoring, logistics teams only react *after* shipments miss delivery windows and incur penalty or demurrage costs.
